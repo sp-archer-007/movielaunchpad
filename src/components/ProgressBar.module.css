@@ -1,0 +1,54 @@
+.wrapper {
+  width: 100%;
+}
+
+.track {
+  width: 100%;
+  background: var(--color-surface-hover);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+}
+
+.sm {
+  height: 4px;
+}
+
+.md {
+  height: 6px;
+}
+
+.lg {
+  height: 10px;
+}
+
+.fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--color-accent), #c084fc);
+  border-radius: var(--radius-full);
+  transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.funded {
+  background: linear-gradient(90deg, var(--color-success), #4ade80);
+}
+
+.labels {
+  display: flex;
+  justify-content: space-between;
+  margin-top: var(--space-xs);
+}
+
+.pct {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-accent);
+}
+
+.funded ~ .labels .pct {
+  color: var(--color-success);
+}
+
+.amounts {
+  font-size: 0.75rem;
+  color: var(--color-text-muted);
+}
